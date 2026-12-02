@@ -7,7 +7,7 @@ category: app
 version: 0.5.1
 summary: Your Wizard profile with its own Nostr ID. Add friends by ID and share your look, build and App Store apps.
 tags: [communication]
-license: GPL-3.0-only
+license: MIT
 source: https://github.com/oscarhenrycollins/profiles
 runtime:
   kind: runtipi

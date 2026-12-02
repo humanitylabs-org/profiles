@@ -3,7 +3,7 @@ name: profiles
 description: Use when the owner asks about his Wizard profile, friends, or sharing his build, skin or apps.
 version: 0.1.0
 author: Hermes Agent
-license: GPL-3.0-only
+license: MIT
 platforms: [linux, macos]
 metadata:
   hermes:
